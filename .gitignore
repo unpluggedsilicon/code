@@ -2,6 +2,8 @@
 __pycache__/
 *.txt
 !requirements.txt
+!ep03-llm/alice_ch1.txt
+!ep05-qwen-tts/chapter1.txt
 *.srt
 whisper-turbo/
 .DS_Store
